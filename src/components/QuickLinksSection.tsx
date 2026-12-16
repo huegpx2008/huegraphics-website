@@ -19,7 +19,7 @@ export function QuickLinksSection() {
     <section id="resources" className="bg-[#050b14] px-5 py-8 sm:px-8 lg:px-10">
       <div className="mx-auto grid max-w-7xl gap-px overflow-hidden rounded-xl border border-white/18 bg-white/12 shadow-[0_26px_90px_rgba(0,0,0,0.42)] lg:grid-cols-[1.12fr_0.88fr]">
         <a
-          href="http://huegraphics.company.site/"
+          href="https://studio.huegraphics.cc/shop"
           target="_blank"
           rel="noreferrer"
           className="group relative overflow-hidden bg-[linear-gradient(135deg,#0a55d8,#0786ff)] p-6 shadow-[0_22px_70px_rgba(0,87,216,0.28)] sm:p-8 lg:p-10"
