@@ -96,7 +96,7 @@ export function Header() {
             Pay Invoice
           </a>
           <a
-            href="http://huegraphics.company.site/"
+            href="https://studio.huegraphics.cc/shop"
             className="inline-flex min-h-11 items-center rounded-xl bg-accent px-2.5 text-[0.68rem] font-extrabold text-white shadow-glow transition hover:bg-[#2a86d8] sm:px-4 sm:text-sm"
           >
             Shop Hue
@@ -160,7 +160,7 @@ export function Header() {
                 </Link>
               ))}
               <a
-                href="http://huegraphics.company.site/"
+                href="https://studio.huegraphics.cc/shop"
                 onClick={closeMobileMenu}
                 className="flex min-h-11 items-center rounded-lg border border-accent/35 bg-accent/10 px-4 text-sm font-bold text-white transition hover:border-accent sm:hidden"
               >

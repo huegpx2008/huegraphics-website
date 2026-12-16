@@ -51,7 +51,7 @@ const resourceGroups = [
       },
       {
         label: "Shop Hue Customer Portal",
-        href: "http://huegraphics.company.site/",
+        href: "https://studio.huegraphics.cc/shop",
         text: "Order ready-to-buy items and active online store products.",
         external: true,
       },
